@@ -1,15 +1,17 @@
-                          {
+{
   "expo": {
     "name": "react-n",
     "slug": "react-n",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
+    "backgroundColor": "#ffff00",
     "scheme": "reactn",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "backgroundColor": "#ffff00"
     },
     "android": {
       "adaptiveIcon": {
